@@ -1,0 +1,89 @@
+{
+  "clauses": [
+    {
+      "excerpt": "physical class",
+      "id": "physical",
+      "lean_fragment": "wmNormalized u ∧ ∀ z, 0 ≤ wmDensity u z",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "existence of a minimizing state",
+      "id": "existence",
+      "lean_fragment": "∃ u : WMEnsemble, wmAdmissible u ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimizing state",
+      "id": "global",
+      "lean_fragment": "∀ v : WMEnsemble, wmAdmissible v → wmEntropy u ≤ wmEntropy v",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+  "reading": {
+    "en": {
+      "contribution": "The target uses countably many weighted wavefunctions and compares extended entropies, keeping competitors of infinite rank and infinite entropy.",
+      "credit": "Van Herstraeten, Cerf and Chabaud pose the attainment question. Liang establishes existence under a fixed rank bound. Maley records the remaining gap.",
+      "motivation": "Can a single optical mode achieve the entropy limit when its Wigner function is a probability density?",
+      "statement": "Among all single-mode density operators with everywhere nonnegative Wigner function, is the infimum of the Wigner differential Shannon entropy attained? In other words, does there exist $\\rho\\in\\mathcal W_+$ such that $h(W_\\rho)\\le h(W_\\sigma)$ for every $\\sigma\\in\\mathcal W_+$?",
+      "title": "Does a single-mode state attain the least entropy of a nonnegative Wigner function?"
+    },
+    "zh": {
+      "contribution": "用可数多个已吸收权重的波函数表示量子态，比较扩展实数值的熵，保留了无限秩和无限熵的竞争态。",
+      "credit": "Van Herstraeten、Cerf 和 Chabaud 提出存在性问题，Liang 处理了固定秩上限的情形，Maley 记录了仍待解决的部分。",
+      "motivation": "当维格纳函数可以看作概率密度时，单个光学模式能否达到熵的下限？",
+      "statement": "在所有维格纳函数处处非负的单模密度算符中，维格纳微分香农熵的下确界能否取到？即是否存在 $\\rho\\in\\mathcal W_+$，使得对每个 $\\sigma\\in\\mathcal W_+$ 都有 $h(W_\\rho)\\le h(W_\\sigma)$？",
+      "title": "非负维格纳函数的最低熵能否由单模量子态取到？"
+    }
+  },
+  "repository": "lean4human/L4H-20261228-072434-6BF3-AttainmentOfMinimumSingleModeWignerEntropy",
+  "review_scope": {
+    "boundary_cases": "The all-zero sequence fails the sum condition. Pure and mixed states are allowed. The first excited state fails positivity at the origin. At a zero of the density the entropy term is zero. Infinite entropy cannot improve upon the vacuum.",
+    "correspondence": {
+      "conclusion": "An admissible witness has entropy no larger than every admissible competitor. The infimum is finite because the vacuum is admissible with finite entropy.",
+      "correspondence": "A positive trace-one operator on this separable space has a countable spectral expansion. Multiply each normalized eigenvector by the square root of its eigenvalue. Conversely the rank-one operators of a normalized sequence sum in trace norm, since their trace norms are the squared vector norms. The sum is positive with trace one. Orthogonality is unnecessary. Reflection and translation preserve null sets and the squared norm. Cauchy–Schwarz bounds the absolute parity integral by that squared norm for every phase-space point, so all integrals exist and the series converges absolutely. Trace continuity against a bounded operator identifies the sum with the displaced parity trace, independent of decomposition. Self-adjointness makes it real. On the admissible class the density lies between zero and the reciprocal of pi, so the entropy integrand is nonnegative. The extended integral therefore keeps infinite values. Both directions preserve every comparison.",
+      "definitions": "Each sequence consists of square-integrable complex wavefunctions whose squared norms sum to one. Each vector includes its square-root weight. Displaced parity sends a function at t to its value at twice x minus t multiplied by the phase with argument twice p times the difference t minus x. This follows by conjugating parity with the displacement on page 2. Summing its real expectation and dividing by pi gives the continuous Wigner function.",
+      "hypotheses": "Both the witness and every competitor must be normalized and have a nonnegative Wigner function at every real phase-space point. Zero vectors allow padding any finite decomposition.",
+      "reviewer": "site-review-uJWTxZs0lIecykldhCx-T0vqvflxb53FY50IJYzWLo4",
+      "scope": "No finite rank, energy, photon-number cutoff or regularity assumption beyond square integrability enters. Only the attainment question is selected.",
+      "source_statement": "Section 13 singles out existence of a minimizing state for the unrestricted class in Section 1. The numerical value is a separate question."
+    },
+    "dependencies": "Mathlib supplies square integrability, Lebesgue integration, infinite sums, complex exponentials and natural logarithms. The target assumes no existence, compactness or entropy inequality.",
+    "domains": "Vectors are complex functions of one real variable. Integration uses Lebesgue measure on the line and the phase plane. The natural logarithm and extended nonnegative integral yield entropy in nats.",
+    "nonvacuity": "A normalized ground-state wavefunction with all other entries zero gives the Gaussian vacuum density and finite entropy. Its positive width and normalization follow from the Gaussian integral.",
+    "preparer": "site-publication-bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+    "reviewer": "site-review-uJWTxZs0lIecykldhCx-T0vqvflxb53FY50IJYzWLo4",
+    "source_sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
+    "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zacharie Van Herstraeten",
+      "Nicolas J. Cerf",
+      "Ulysse Chabaud"
+    ],
+    "locator": "Section 13, page 27, closing two sentences on the physical class and attainment",
+    "path": "README.md",
+    "prior_credit": "Van Herstraeten, Cerf and Chabaud ask both for the best lower bound and for attainment. Zixuan He constructs a subvacuum example. Liang reports attainment at every fixed rank cap and identifies a rank-dependent estimate. Maley gives improved bounds and restates the existence question separately.",
+    "revision": "bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+    "sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded"
+  },
+  "source_digest": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
+  "sources": {
+    "README.md": {
+      "sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.MeasureTheory.Function.LpSpace.Basic\nimport Mathlib.MeasureTheory.Integral.Bochner.Basic\nimport Mathlib.MeasureTheory.Measure.Lebesgue.Basic\nimport Mathlib.Analysis.SpecialFunctions.Log.Basic\nimport Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic\n\nabbrev WMEnsemble := ℕ → ℝ → ℂ\n\ndef wmNormalized (u : WMEnsemble) : Prop :=\n  (∀ j, MeasureTheory.MemLp (u j) 2 MeasureTheory.volume) ∧\n  HasSum (fun j => MeasureTheory.integral MeasureTheory.volume\n    (fun t : ℝ => ‖u j t‖ ^ 2)) (1 : ℝ)\n\nnoncomputable def wmParity (f : ℝ → ℂ) (z : ℝ × ℝ) : ℝ :=\n  Complex.re (MeasureTheory.integral MeasureTheory.volume (fun t : ℝ =>\n    star (f t) * Complex.exp (Complex.I * ((2 * z.2 * (t - z.1) : ℝ) : ℂ)) *\n      f (2 * z.1 - t)))\n\nnoncomputable def wmDensity (u : WMEnsemble) (z : ℝ × ℝ) : ℝ :=\n  (∑' j, wmParity (u j) z) / Real.pi\n\ndef wmAdmissible (u : WMEnsemble) : Prop :=\n  wmNormalized u ∧ ∀ z, 0 ≤ wmDensity u z\n\nnoncomputable def wmEntropy (u : WMEnsemble) : ENNReal :=\n  MeasureTheory.lintegral MeasureTheory.volume (fun z : ℝ × ℝ =>\n    ENNReal.ofReal (-(wmDensity u z) * Real.log (wmDensity u z)))\n\ndef wishpool_target_prop : Prop :=\n  ∃ u : WMEnsemble, wmAdmissible u ∧\n    ∀ v : WMEnsemble, wmAdmissible v → wmEntropy u ≤ wmEntropy v\n",
+    "state": "preparing",
+    "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8"
+  },
+  "target_id": "proposition"
+}

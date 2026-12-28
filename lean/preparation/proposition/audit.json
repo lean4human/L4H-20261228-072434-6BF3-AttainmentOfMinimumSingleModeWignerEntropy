@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero vectors can pad finite decompositions. The parity operator is unitary, so its expectation has absolute value bounded by the squared norm.",
+      "clause": "physical",
+      "conclusion": "The sequence defines a positive operator with trace one, and the pointwise inequality selects exactly the nonnegative Wigner functions.",
+      "definitions": "Each square integrable wavefunction incorporates its square root weight and contributes its displaced parity expectation to the density.",
+      "dependencies": "For each term the trace norm of the rank one operator is the squared norm of its vector. Trace norm convergence justifies the density as a series.",
+      "hypotheses": "The sum of squared norms equals one. There are no requirements of orthogonality, finite support, energy, symmetry or fixed rank.",
+      "nonvacuity": "The normalized vacuum belongs to this class, with its everywhere positive Gaussian density and finite entropy.",
+      "quantifiers": "Normalization and nonnegativity are imposed separately on each candidate decomposition and are required at every phase space point.",
+      "scope_and_credit": "The physical class is defined in Sections 1 and 1.2 of the pinned Maley edition and carried unchanged into the attainment question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero eigenvalues and finite spectral supports are accommodated by zero terms in the countable sequence.",
+      "clause": "existence",
+      "conclusion": "One admissible sequence represents the candidate state and must remain fixed throughout every subsequent entropy comparison.",
+      "definitions": "A positive trace class state on this separable Hilbert space has a countable spectral resolution that gives one such sequence of weighted vectors.",
+      "dependencies": "The trace identity uses continuity against bounded displaced parity. Its real part preserves the expectation of this self-adjoint operator.",
+      "hypotheses": "The existential hypothesis requires an actual state, with no ambient compactness, rank bound, or restriction to a Gaussian frame.",
+      "nonvacuity": "A finite entropy comparison is available from the vacuum. The proposition asks for an attaining state in this nonempty class.",
+      "quantifiers": "The existential quantifier chooses one normalized sequence whose density is nonnegative at every phase space point.",
+      "scope_and_credit": "The closing sentences of Section 13 pose existence. Van Herstraeten, Cerf and Chabaud ask it explicitly in the cited earlier edition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero density the product contributes zero. The reciprocal of pi bounds a nonnegative density, so clipping to extended nonnegative values preserves the integrand.",
+      "clause": "global",
+      "conclusion": "The witness has entropy at most that of every competitor. This expresses attainment of the infimum without stating its value.",
+      "definitions": "The entropy is the extended integral of the negative density times its natural logarithm over the real phase plane.",
+      "dependencies": "Lebesgue integration and the nonnegative extended real order retain infinite entropy. The trace bound ensures the integrand is nonnegative.",
+      "hypotheses": "Only competitors with a normalized state and nonnegative Wigner function are compared. No fixed-rank hypothesis restricts the comparison.",
+      "nonvacuity": "The Gaussian vacuum density has finite entropy. A witness of infinite entropy therefore cannot satisfy all comparisons.",
+      "quantifiers": "The universal quantifier ranges over every normalized admissible sequence after the witness is fixed.",
+      "scope_and_credit": "Liang treats each fixed rank cap and explicitly leaves unrestricted attainment open in Section 7. The present claim keeps the unrestricted class.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7347fc4c35d49bbabe8c91f4b17efef6e3d4ffcf01fb0cf7eb707ffb0be0dc03",
+  "repository": "lean4human/L4H-20261228-072434-6BF3-AttainmentOfMinimumSingleModeWignerEntropy",
+  "reviewer_operation": "site-review-uJWTxZs0lIecykldhCx-T0vqvflxb53FY50IJYzWLo4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned closing attainment question and the source definitions in Sections 1 and 1.2 match the frozen witness and comparison over all normalized decompositions. Every state has a spectral decomposition and every normalized sequence defines a trace one state. The trace bound identifies pointwise nonnegativity and makes the extended entropy integral agree with the physical entropy including infinite values.",
+  "source_digest": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
+  "target_id": "proposition"
+}
