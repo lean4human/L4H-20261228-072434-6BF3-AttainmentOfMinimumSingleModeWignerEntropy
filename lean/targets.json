@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-072434-6BF3-AttainmentOfMinimumSingleModeWignerEntropy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8",
+      "source": {
+        "revision": "bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+        "path": "README.md",
+        "sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
+        "authors": [
+          "Zacharie Van Herstraeten",
+          "Nicolas J. Cerf",
+          "Ulysse Chabaud"
+        ],
+        "locator": "Section 13, page 27, closing two sentences on the physical class and attainment",
+        "prior_credit": "Van Herstraeten, Cerf and Chabaud ask both for the best lower bound and for attainment. Zixuan He constructs a subvacuum example. Liang reports attainment at every fixed rank cap and identifies a rank-dependent estimate. Maley gives improved bounds and restates the existence question separately."
+      },
+      "reading": {
+        "en": {
+          "statement": "Among all single-mode density operators with everywhere nonnegative Wigner function, is the infimum of the Wigner differential Shannon entropy attained? In other words, does there exist $\\rho\\in\\mathcal W_+$ such that $h(W_\\rho)\\le h(W_\\sigma)$ for every $\\sigma\\in\\mathcal W_+$?",
+          "title": "Does a single-mode state attain the least entropy of a nonnegative Wigner function?",
+          "value": "An answer would tell us whether a physical state can realize the lowest entropy or whether one can only approach it along a sequence of states."
+        },
+        "zh": {
+          "statement": "在所有维格纳函数处处非负的单模密度算符中，维格纳微分香农熵的下确界能否取到？即是否存在 $\\rho\\in\\mathcal W_+$，使得对每个 $\\sigma\\in\\mathcal W_+$ 都有 $h(W_\\rho)\\le h(W_\\sigma)$？",
+          "title": "非负维格纳函数的最低熵能否由单模量子态取到？",
+          "value": "答案将判定是否存在一个物理态能取到最低熵，还是只能通过一列态逼近下确界。"
+        }
+      }
+    }
+  }
 }
