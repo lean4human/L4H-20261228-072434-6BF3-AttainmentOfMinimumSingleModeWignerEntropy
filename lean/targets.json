@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8",
-      "source": {
-        "revision": "bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
-        "path": "README.md",
-        "sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
-        "authors": [
-          "Zacharie Van Herstraeten",
-          "Nicolas J. Cerf",
-          "Ulysse Chabaud"
-        ],
-        "locator": "Section 13, page 27, closing two sentences on the physical class and attainment",
-        "prior_credit": "Van Herstraeten, Cerf and Chabaud ask both for the best lower bound and for attainment. Zixuan He constructs a subvacuum example. Liang reports attainment at every fixed rank cap and identifies a rank-dependent estimate. Maley gives improved bounds and restates the existence question separately."
-      },
       "reading": {
         "en": {
           "statement": "Among all single-mode density operators with everywhere nonnegative Wigner function, is the infimum of the Wigner differential Shannon entropy attained? In other words, does there exist $\\rho\\in\\mathcal W_+$ such that $h(W_\\rho)\\le h(W_\\sigma)$ for every $\\sigma\\in\\mathcal W_+$?",
@@ -37,7 +23,45 @@
           "title": "非负维格纳函数的最低熵能否由单模量子态取到？",
           "value": "答案将判定是否存在一个物理态能取到最低熵，还是只能通过一列态逼近下确界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The all-zero sequence fails the sum condition. Pure and mixed states are allowed. The first excited state fails positivity at the origin. At a zero of the density the entropy term is zero. Infinite entropy cannot improve upon the vacuum.",
+        "correspondence": {
+          "conclusion": "An admissible witness has entropy no larger than every admissible competitor. The infimum is finite because the vacuum is admissible with finite entropy.",
+          "correspondence": "A positive trace-one operator on this separable space has a countable spectral expansion. Multiply each normalized eigenvector by the square root of its eigenvalue. Conversely the rank-one operators of a normalized sequence sum in trace norm, since their trace norms are the squared vector norms. The sum is positive with trace one. Orthogonality is unnecessary. Reflection and translation preserve null sets and the squared norm. Cauchy–Schwarz bounds the absolute parity integral by that squared norm for every phase-space point, so all integrals exist and the series converges absolutely. Trace continuity against a bounded operator identifies the sum with the displaced parity trace, independent of decomposition. Self-adjointness makes it real. On the admissible class the density lies between zero and the reciprocal of pi, so the entropy integrand is nonnegative. The extended integral therefore keeps infinite values. Both directions preserve every comparison.",
+          "definitions": "Each sequence consists of square-integrable complex wavefunctions whose squared norms sum to one. Each vector includes its square-root weight. Displaced parity sends a function at t to its value at twice x minus t multiplied by the phase with argument twice p times the difference t minus x. This follows by conjugating parity with the displacement on page 2. Summing its real expectation and dividing by pi gives the continuous Wigner function.",
+          "hypotheses": "Both the witness and every competitor must be normalized and have a nonnegative Wigner function at every real phase-space point. Zero vectors allow padding any finite decomposition.",
+          "reviewer": "site-review-uJWTxZs0lIecykldhCx-T0vqvflxb53FY50IJYzWLo4",
+          "scope": "No finite rank, energy, photon-number cutoff or regularity assumption beyond square integrability enters. Only the attainment question is selected.",
+          "source_statement": "Section 13 singles out existence of a minimizing state for the unrestricted class in Section 1. The numerical value is a separate question."
+        },
+        "dependencies": "Mathlib supplies square integrability, Lebesgue integration, infinite sums, complex exponentials and natural logarithms. The target assumes no existence, compactness or entropy inequality.",
+        "domains": "Vectors are complex functions of one real variable. Integration uses Lebesgue measure on the line and the phase plane. The natural logarithm and extended nonnegative integral yield entropy in nats.",
+        "evidence": {
+          "audit_sha256": "b5b088a2d42a1f0feda5aac1666e9db5ebdd4cb2fc36c7eca11e53618542d617",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7347fc4c35d49bbabe8c91f4b17efef6e3d4ffcf01fb0cf7eb707ffb0be0dc03"
+        },
+        "nonvacuity": "A normalized ground-state wavefunction with all other entries zero gives the Gaussian vacuum density and finite entropy. Its positive width and normalization follow from the Gaussian integral.",
+        "preparer": "site-publication-bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+        "reviewer": "site-review-uJWTxZs0lIecykldhCx-T0vqvflxb53FY50IJYzWLo4",
+        "source_sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded",
+        "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8"
+      },
+      "source": {
+        "authors": [
+          "Zacharie Van Herstraeten",
+          "Nicolas J. Cerf",
+          "Ulysse Chabaud"
+        ],
+        "locator": "Section 13, page 27, closing two sentences on the physical class and attainment",
+        "path": "README.md",
+        "prior_credit": "Van Herstraeten, Cerf and Chabaud ask both for the best lower bound and for attainment. Zixuan He constructs a subvacuum example. Liang reports attainment at every fixed rank cap and identifies a rank-dependent estimate. Maley gives improved bounds and restates the existence question separately.",
+        "revision": "bab61dc9ffb45748b7f615f55f7987b7d4dc1846",
+        "sha256": "283807b8dae8be19ee9b2c58387ba1811779aac3b4677f2d4f1f299e5b9bdded"
+      },
+      "state": "ready",
+      "target_digest": "be45573076be9e5de865f58e76ca0b43596668bb2296085718d34028b264d0f8"
     }
   }
 }
